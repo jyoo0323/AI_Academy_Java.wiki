@@ -1,7 +1,8 @@
 Welcome to the AI_Academy_Java wiki!
 # fgfff
 ## fgfgff
-
------|------|-------|------
----------------------------
----ffff---|---
+1.aaaaa
+1.ddddd
+'
+vhjghg g 
+'
