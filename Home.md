@@ -4,6 +4,6 @@ Welcome to the AI_Academy_Java wiki!
 1. aaaaa
 1. ddddd
 
-'''
+---
 vhjghg g 
-'''
+---
